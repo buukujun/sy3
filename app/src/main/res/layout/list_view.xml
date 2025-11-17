@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">  <!-- 垂直排列：先ListView，后Button -->
+
+    <!-- 列表视图，占据除按钮外的所有上方空间 -->
+    <ListView
+        android:id="@+id/list_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:choiceMode="singleChoice"
+        android:listSelector="#600"/>
+
+    <!-- 底部按钮，固定在下方 -->
+    <Button
+        android:id="@+id/bottom_button"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center"
+        android:text="请选择一个动物"
+        android:layout_margin="16dp"
+        android:background="@drawable/rounded_button_shape"/>
+</LinearLayout>

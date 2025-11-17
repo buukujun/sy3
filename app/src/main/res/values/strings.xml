@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">sy3</string>
+    <string name="listview">ListView</string>
+    <string name="dialog" />
+    <string name="alertdialog">alertdialog</string>
+    <string name="xmldy">xmldy</string>
+    <string name="menu_test">MenuTest</string>
+    <string name="actionmode">actionmode</string>
+</resources>
